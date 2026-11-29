@@ -77,6 +77,19 @@ export const routes = {
 
 export type RouteKey = keyof typeof routes;
 
+/**
+ * The only pages Google is asked to index (in INDEXED_LANGS): tools and data that exist nowhere else,
+ * plus the pages that explain who we are. Everything else (articles, course lessons, side guides)
+ * stays online and linked, but carries noindex and is left out of the sitemap. Decided on
+ * 29-nov-2026 after the whole site stopped getting impressions on 17-oct-2026: ~430 pages in three
+ * weeks on a new domain looked like scaled content. Add a key here to index a page again.
+ */
+export const CORE_ROUTES: RouteKey[] = [
+  'home', 'strategy', 'printable', 'simulator', 'course', 'howToPlay', 'counting',
+  'data', 'dataBust', 'dataRules', 'bettingSim', 'lossCalc', 'app',
+  'about', 'privacy', 'terms', 'support',
+];
+
 // Pages of the pack languages (ja, pt, it, nl, zh) come from their packs.
 for (const [lang, pack] of Object.entries(packs)) {
   for (const [key, path] of Object.entries(pack?.routes ?? {})) {

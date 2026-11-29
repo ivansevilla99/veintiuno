@@ -20,11 +20,14 @@ const esc = (s) => s.replace(/&/g, '&amp;');
 const groups = new Map();
 let withLastmod = 0;
 let withAlternates = 0;
+let skipped = 0;
 for (const loc of locs) {
   const path = loc.replace(SITE, '');
   const file = join(DIST, path, 'index.html');
   if (!existsSync(file)) { console.error('missing page for', loc); process.exit(1); }
   const html = readFileSync(file, 'utf8');
+  // Pages marked noindex (see CORE_ROUTES / INDEXED_LANGS in src/lib/site.ts) don't belong in the sitemap.
+  if (/<meta name="robots" content="noindex/.test(html)) { skipped++; continue; }
   const alternates = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]]);
   const lastmod = html.match(/<time datetime="(\d{4}-\d{2}-\d{2})"/)?.[1];
   const first = path.split('/')[1];
@@ -51,4 +54,4 @@ for (const key of ['es', ...LANG_DIRS]) {
 index += '</sitemapindex>';
 writeFileSync(join(DIST, 'sitemap-index.xml'), index);
 rmSync(source);
-console.log(`sitemap: ${locs.length} URLs in ${groups.size} files, ${withLastmod} with lastmod, ${withAlternates} with hreflang alternates`);
+console.log(`sitemap: ${locs.length - skipped} URLs (${skipped} noindex skipped) in ${groups.size} files, ${withLastmod} with lastmod, ${withAlternates} with hreflang alternates`);
