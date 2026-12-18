@@ -37,8 +37,11 @@ const faq = [
   { q: 'ブラックジャックの標準偏差とは何ですか？', a: '運だけで結果が平均からどれだけずれるかを表す数字です。ブラックジャックでは1ハンドあたり約1.15ベットで、ハンド数の平方根に比例して大きくなります。100ハンドでは約11.5ベットとなり、期待損失よりずっと大きくなります。' },
   { q: 'カードカウンティングをする場合もこの計算機は使えますか？', a: '使えません。カウンターはカウントに応じて賭け金を変え、ときにはハウスに対して有利になることもあります。この計算機は一定の賭け金で、ベーシックストラテジーかそれ以下のプレイを前提にしています。' },
 ];
+
+const schema = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "計算機：ブラックジャックでいくら負けるか", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "ja", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "url": "https://veintiunoapp.com/ja/blackjack-loss-calculator/", "author": {"@type": "Person", "name": "Iván Sevilla"}}];
 ---
 <Guide
+  extraSchema={schema}
   lang="ja"
   route="lossCalc"
   title="ブラックジャック損失計算機：プレイにいくらかかる？"

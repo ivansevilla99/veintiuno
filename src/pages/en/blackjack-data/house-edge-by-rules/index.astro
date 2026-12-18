@@ -35,8 +35,11 @@ const faq = [
   { q: 'What is the house edge in blackjack?', a: 'With perfect basic strategy, between 0.2% and 0.7% depending on the rules; with 6 decks and typical Las Vegas rules, about 0.4%. Playing by gut feel, the real edge is much bigger.' },
   { q: 'Does the number of decks matter?', a: 'Yes, but less than other rules. Going from 6 to 8 decks costs about 0.02 points; dropping to 2 decks saves you about 0.17. The blackjack payout and whether the dealer hits soft 17 matter far more.' },
 ];
+
+const schema = [{"@context": "https://schema.org", "@type": "Dataset", "name": "Blackjack house edge by table rules", "description": "How much each table rule changes the blackjack house edge (6:5, H17, deck count, surrender, double after split, hole card) and the edge at the most common tables.", "url": "https://veintiunoapp.com/en/blackjack-data/house-edge-by-rules/", "inLanguage": "en", "isAccessibleForFree": true, "keywords": ["blackjack", "house edge", "rules"], "creator": {"@type": "Person", "name": "Iván Sevilla", "url": "https://veintiunoapp.com/"}, "publisher": {"@type": "Organization", "name": "Veintiuno", "url": "https://veintiunoapp.com/"}}];
 ---
 <Guide
+  extraSchema={schema}
   lang="en"
   route="dataRules"
   title="Blackjack House Edge by Rules: What Each Rule Costs"

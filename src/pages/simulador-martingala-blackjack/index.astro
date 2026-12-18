@@ -18,8 +18,11 @@ const rows: [string, string, string, string, string, string][] = [
   ['Paroli', '46 %', '0 %', '≈ −10 €', '−20 €', '≈ 1.700 €'],
   ['D’Alembert', '58 %', '28 %', '≈ −30 €', '+210 €', '≈ 5.000 €'],
 ];
+
+const schema = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Simulador de Martingala y sistemas de apuesta en blackjack", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "EUR"}, "url": "https://veintiunoapp.com/simulador-martingala-blackjack/", "author": {"@type": "Person", "name": "Iván Sevilla"}}];
 ---
 <Guide
+  extraSchema={schema}
   lang="es"
   route="bettingSim"
   title="Simulador de Martingala y sistemas de apuesta en blackjack"

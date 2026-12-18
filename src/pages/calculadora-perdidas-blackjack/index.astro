@@ -37,8 +37,11 @@ const faq = [
   { q: '¿Qué es la desviación típica en el blackjack?', a: 'Mide lo que se desvía tu resultado del promedio por pura suerte. En blackjack ronda 1,15 apuestas por mano, y crece con la raíz del número de manos: tras 100 manos, la desviación es de unas 11 apuestas, mucho mayor que la pérdida esperada.' },
   { q: '¿Sirve esta calculadora si cuento cartas?', a: 'No. Un contador cambia su apuesta según la cuenta y, a veces, tiene ventaja sobre la casa; la calculadora supone apuesta constante y estrategia básica o peor.' },
 ];
+
+const schema = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora: cuánto pierdes jugando al blackjack", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "EUR"}, "url": "https://veintiunoapp.com/calculadora-perdidas-blackjack/", "author": {"@type": "Person", "name": "Iván Sevilla"}}];
 ---
 <Guide
+  extraSchema={schema}
   lang="es"
   route="lossCalc"
   title="Calculadora de pérdidas en blackjack: cuánto cuesta jugar"

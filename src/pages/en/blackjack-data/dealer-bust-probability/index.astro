@@ -16,8 +16,11 @@ const faq = [
   { q: 'Which upcard makes the dealer bust the least?', a: 'An ace: once blackjack has been ruled out, the dealer busts about 17% of the time. With a 7, 8, 9 or 10, between 23% and 26%.' },
   { q: 'How much does it change if the dealer hits soft 17 (H17)?', a: 'The dealer busts a bit more with low cards and with an ace, because they keep hitting in spots where they used to stand; but they also finish on 18–21 more often. Overall, H17 is worse for the player: it raises the house edge by about 0.2 percentage points.' },
 ];
+
+const schema = [{"@context": "https://schema.org", "@type": "Dataset", "name": "Dealer bust probability in blackjack, by upcard", "description": "Probability that the dealer busts and of each final total (17 to 21) by upcard, with six decks, S17 and H17, computed with the Veintiuno engine.", "url": "https://veintiunoapp.com/en/blackjack-data/dealer-bust-probability/", "inLanguage": "en", "isAccessibleForFree": true, "keywords": ["blackjack", "dealer", "bust probability", "house edge"], "creator": {"@type": "Person", "name": "Iván Sevilla", "url": "https://veintiunoapp.com/"}, "publisher": {"@type": "Organization", "name": "Veintiuno", "url": "https://veintiunoapp.com/"}}];
 ---
 <Guide
+  extraSchema={schema}
   lang="en"
   route="dataBust"
   title="Dealer Bust Probability in Blackjack (Exact Table)"

@@ -35,8 +35,11 @@ const faq = [
   { q: '¿Cuál es la ventaja de la casa en el blackjack?', a: 'Jugando con estrategia básica perfecta, entre el 0,2 % y el 0,7 % según las reglas; con 6 barajas y reglas típicas de Las Vegas, alrededor del 0,4 %. Jugando a intuición, la ventaja real es mucho mayor.' },
   { q: '¿Importa el número de barajas?', a: 'Sí, pero menos que otras reglas. Pasar de 6 a 8 barajas cuesta unos 0,02 puntos; bajar a 2 barajas te ahorra unos 0,17. Mucho más importan el pago del blackjack y si el crupier pide con 17 blando.' },
 ];
+
+const schema = [{"@context": "https://schema.org", "@type": "Dataset", "name": "Ventaja de la casa del blackjack según las reglas", "description": "Cuánto cambia la ventaja de la casa del blackjack con cada regla de la mesa (6:5, H17, barajas, rendición, doblar tras dividir, carta oculta) y en las mesas más comunes.", "url": "https://veintiunoapp.com/datos/ventaja-casa-reglas-blackjack/", "inLanguage": "es", "isAccessibleForFree": true, "keywords": ["blackjack", "ventaja de la casa", "reglas"], "creator": {"@type": "Person", "name": "Iván Sevilla", "url": "https://veintiunoapp.com/"}, "publisher": {"@type": "Organization", "name": "Veintiuno", "url": "https://veintiunoapp.com/"}}];
 ---
 <Guide
+  extraSchema={schema}
   lang="es"
   route="dataRules"
   title="Ventaja de la casa en blackjack según las reglas (tabla)"

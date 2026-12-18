@@ -18,8 +18,11 @@ const rows: [string, string, string, string, string, string][] = [
   ['Paroli', '47%', '0%', '≈ −$5', '−$15', '≈ $1,650'],
   ['D’Alembert', '57%', '31%', '≈ −$19', '+$210', '≈ $5,300'],
 ];
+
+const schema = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Martingale and betting system simulator for blackjack", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "en", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "url": "https://veintiunoapp.com/en/martingale-blackjack-simulator/", "author": {"@type": "Person", "name": "Iván Sevilla"}}];
 ---
 <Guide
+  extraSchema={schema}
   lang="en"
   route="bettingSim"
   title="Martingale Blackjack Simulator: Does Any Betting System Work?"

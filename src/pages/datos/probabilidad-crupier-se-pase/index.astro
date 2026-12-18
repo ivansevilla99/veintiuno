@@ -16,8 +16,11 @@ const faq = [
   { q: '¿Con qué carta se pasa menos?', a: 'Con un as: una vez descartado el blackjack, se pasa alrededor del 17 % de las veces. Con 7, 8, 9 y 10, entre el 23 % y el 26 %.' },
   { q: '¿Cuánto cambia si el crupier pide con 17 blando (H17)?', a: 'Se pasa algo más con cartas bajas y con el as, porque sigue pidiendo en situaciones en las que antes se plantaba; pero también termina más a menudo con 18–21. En conjunto, H17 es peor para el jugador: sube la ventaja de la casa en torno a 0,2 puntos.' },
 ];
+
+const schema = [{"@context": "https://schema.org", "@type": "Dataset", "name": "Probabilidad de que el crupier se pase en blackjack, por carta visible", "description": "Probabilidad de que el crupier se pase y de cada total final (17 a 21) según su carta visible, con 6 barajas, S17 y H17, calculada con el motor de Veintiuno.", "url": "https://veintiunoapp.com/datos/probabilidad-crupier-se-pase/", "inLanguage": "es", "isAccessibleForFree": true, "keywords": ["blackjack", "crupier", "probabilidad", "bust"], "creator": {"@type": "Person", "name": "Iván Sevilla", "url": "https://veintiunoapp.com/"}, "publisher": {"@type": "Organization", "name": "Veintiuno", "url": "https://veintiunoapp.com/"}}];
 ---
 <Guide
+  extraSchema={schema}
   lang="es"
   route="dataBust"
   title="Probabilidad de que el crupier se pase en blackjack (tabla)"

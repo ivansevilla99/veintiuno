@@ -37,8 +37,11 @@ const faq = [
   { q: 'What is standard deviation in blackjack?', a: 'It measures how far your result drifts from the average by luck alone. In blackjack it is around 1.15 bets per hand, and it grows with the square root of the number of hands: after 100 hands it is about 11.5 bets, much larger than the expected loss.' },
   { q: 'Does this calculator work if I count cards?', a: 'No. A counter changes the bet with the count and can sometimes have an edge over the house; the calculator assumes a constant bet and basic strategy or worse.' },
 ];
+
+const schema = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculator: how much you lose playing blackjack", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "en", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "url": "https://veintiunoapp.com/en/blackjack-loss-calculator/", "author": {"@type": "Person", "name": "Iván Sevilla"}}];
 ---
 <Guide
+  extraSchema={schema}
   lang="en"
   route="lossCalc"
   title="Blackjack Loss Calculator: What Does Playing Really Cost?"

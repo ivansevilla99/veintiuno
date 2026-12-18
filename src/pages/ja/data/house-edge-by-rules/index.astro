@@ -35,8 +35,11 @@ const faq = [
   { q: 'ブラックジャックのハウスエッジはどれくらいですか？', a: '完璧なベーシックストラテジーなら、ルールに応じて0.2%から0.7%の間です。6デッキで典型的なラスベガスのルールなら、およそ0.4%です。勘でプレイすれば、実際のハウスエッジはずっと大きくなります。' },
   { q: 'デッキ数は影響しますか？', a: 'はい、ただし他のルールほどではありません。6デッキから8デッキになるとおよそ0.02ポイントのコスト、2デッキに減らせばおよそ0.17ポイント得をします。ブラックジャックの配当や、ディーラーがソフト17でヒットするかどうかの方がはるかに重要です。' },
 ];
+
+const schema = [{"@context": "https://schema.org", "@type": "Dataset", "name": "ルール別のブラックジャックのハウスエッジ", "description": "6:5の配当、H17、デッキ数、サレンダー、スプリット後のダブルダウン、ホールカードなどのルールがハウスエッジをどれだけ変えるか。", "url": "https://veintiunoapp.com/ja/data/house-edge-by-rules/", "inLanguage": "ja", "isAccessibleForFree": true, "keywords": ["ブラックジャック", "ハウスエッジ", "ルール"], "creator": {"@type": "Person", "name": "Iván Sevilla", "url": "https://veintiunoapp.com/"}, "publisher": {"@type": "Organization", "name": "Veintiuno", "url": "https://veintiunoapp.com/"}}];
 ---
 <Guide
+  extraSchema={schema}
   lang="ja"
   route="dataRules"
   title="ルール別のブラックジャックのハウスエッジ：各ルールのコスト"

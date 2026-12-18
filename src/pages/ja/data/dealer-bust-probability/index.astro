@@ -16,8 +16,11 @@ const faq = [
   { q: 'ディーラーが最もバーストしにくいアップカードは？', a: 'エースです。ブラックジャックでないことが確認された後、ディーラーがバーストするのはおよそ17%です。7、8、9、10なら23%から26%の間です。' },
   { q: 'ディーラーがソフト17でヒットする（H17）と、どれくらい変わりますか？', a: '以前ならスタンドしていた場面でもヒットを続けるため、低いカードやエースの時にディーラーがバーストする確率は少し上がります。しかし18〜21で終わることも増えます。全体としてH17はプレイヤーに不利で、ハウスエッジがおよそ0.2ポイント上がります。' },
 ];
+
+const schema = [{"@context": "https://schema.org", "@type": "Dataset", "name": "ブラックジャックのディーラーのバースト確率（アップカード別）", "description": "アップカード別のディーラーのバースト確率と、最終合計（17〜21）の確率。6デッキ、S17とH17、Veintiunoのエンジンで計算。", "url": "https://veintiunoapp.com/ja/data/dealer-bust-probability/", "inLanguage": "ja", "isAccessibleForFree": true, "keywords": ["ブラックジャック", "ディーラー", "バースト確率"], "creator": {"@type": "Person", "name": "Iván Sevilla", "url": "https://veintiunoapp.com/"}, "publisher": {"@type": "Organization", "name": "Veintiuno", "url": "https://veintiunoapp.com/"}}];
 ---
 <Guide
+  extraSchema={schema}
   lang="ja"
   route="dataBust"
   title="ブラックジャックのディーラーのバースト確率（正確な表）"

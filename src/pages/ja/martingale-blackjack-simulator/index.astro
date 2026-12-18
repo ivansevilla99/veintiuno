@@ -18,8 +18,11 @@ const rows: [string, string, string, string, string, string][] = [
   ['パーレー', '47%', '0%', '≈ −$5', '−$15', '≈ $1,650'],
   ['ダランベール', '57%', '31%', '≈ −$19', '+$210', '≈ $5,300'],
 ];
+
+const schema = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "マーチンゲールと賭け方システムのシミュレーター", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "ja", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "url": "https://veintiunoapp.com/ja/martingale-blackjack-simulator/", "author": {"@type": "Person", "name": "Iván Sevilla"}}];
 ---
 <Guide
+  extraSchema={schema}
   lang="ja"
   route="bettingSim"
   title="マーチンゲール・ブラックジャック・シミュレーター：賭け方のシステムは通用する？"
